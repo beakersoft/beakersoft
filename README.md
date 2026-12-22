@@ -27,11 +27,11 @@ Hey, i'm Luke a software developer from the UK. Check out my blog at [lukeniland
 <!--START_SECTION:waka-->
 
 ```txt
-C#                                 21 hrs 47 mins        ████████████▒░░░░░░░░░░░░   48.87 %
-Other                              11 hrs 19 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.41 %
-Markdown                           2 hrs 19 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.20 %
-Binary                             1 hr 48 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 %
-Terraform                          1 hr 37 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 %
+C#                                 21 hrs 12 mins        ████████████▓░░░░░░░░░░░░   50.15 %
+Other                              10 hrs 11 mins        ██████░░░░░░░░░░░░░░░░░░░   24.09 %
+Markdown                           2 hrs 19 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.48 %
+Binary                             1 hr 48 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 %
+XML                                1 hr 35 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 %
 ```
 
 <!--END_SECTION:waka-->
